@@ -1,25 +1,24 @@
-# 🎈 Blank app template
+# 👗 Fashion MNIST Classification
 
-A simple Streamlit app template for you to modify!
+Application Streamlit qui reconnaît des vêtements (dataset Fashion MNIST)
+avec un réseau de neurones convolutif (CNN) TensorFlow.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Lancer l'application en local
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://fashion-mnist-cnn-app.streamlit.app
 
-   ```
-   $ uv sync
-   ```
+## Déployer sur Streamlit Community Cloud
 
-2. Run the app
+1. Pousser `streamlit_app.py`, `requirements.txt` et les autres fichiers du
+   projet dans le dépôt GitHub.
+2. Dans Streamlit Community Cloud, choisir le dépôt et le fichier
+   `streamlit_app.py`.
+3. Déployer l'application, puis cliquer sur « Reboot » si nécessaire.
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+L'entraînement du CNN prend plusieurs minutes à la première ouverture.
+Ensuite, le modèle est gardé en cache tant que l'application tourne.
